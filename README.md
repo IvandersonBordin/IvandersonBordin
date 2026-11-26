@@ -10,20 +10,13 @@ Estou retomando meus estudos em desenvolvimento de software e pretendo concluir 
 
 ### [Handkerchief — Port para PlayStation Vita](https://github.com/IvandersonBordin/handkerchief-vita)
 
-Port não oficial do jogo *Handkerchief* (Windows, 1999–2000) para **PlayStation Vita**, desenvolvido com recompilação estática de x86 para C e implementação do ambiente necessário para executar o código original.
+Port nativo e não oficial de *Handkerchief*, jogo de PC de 1999, para **PlayStation Vita**. Recompilei o código original de x86 para ARM com C, Python, SDL2 e VitaSDK.
 
-**O projeto já roda em um PS Vita real**, além do Linux. Entre os avanços:
+**Campanha completa jogável em beta pública.** Testado em um PS Vita 1000, o port roda da abertura aos créditos, com os 10 territórios e chefes, a 25 FPS originais. Inclui widescreen nativo, controles remapeáveis, salvamento a qualquer momento e suporte opcional à tradução de fã em português do Brasil.
 
-- Jogo executando na velocidade original de **25 FPS** no modo 4:3;
-- Gráficos, músicas, efeitos sonoros e controles funcionando;
-- Menus, configurações e sistema de salvar/carregar implementados;
-- Áreas do jogo carregando e transições testadas;
-- Opção experimental de **widescreen nativo (848×480)**;
-- Desenvolvimento em **C, Python, SDL2 e VitaSDK**, com engenharia reversa e apoio do **Claude Code**.
+O instalador do jogo (VPK) é gerado com um utilitário para Windows ou Linux que usa sua cópia do jogo original.
 
-> 🚧 **Em desenvolvimento:** o port já é executável e jogável, mas ainda precisa de testes completos, ajustes e correções. Requer uma cópia própria do jogo original.
-
-[**Ver o projeto, demonstração e documentação →**](https://github.com/IvandersonBordin/handkerchief-vita)
+[**Baixar o utilitário**](https://github.com/IvandersonBordin/handkerchief-vita/releases/latest) · [**Guia em português**](https://github.com/IvandersonBordin/handkerchief-vita/blob/main/GUIA-PT.md)
 
 ---
 

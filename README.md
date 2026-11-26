@@ -1,6 +1,6 @@
 # Olá, eu sou o Ivanderson! 👋
 
-Sou professor, pedagogo e técnico em informática, de Jaru (RO). Gosto de Linux, programação, engenharia reversa e desenvolvimento **homebrew** para consoles.
+Sou professor, pedagogo e técnico em informática. Gosto de Linux, programação, engenharia reversa e desenvolvimento **homebrew** para consoles.
 
 Estou retomando meus estudos em desenvolvimento de software e pretendo concluir minha formação em **Análise e Desenvolvimento de Sistemas (ADS)**. Atualmente, meu foco é aprender na prática com projetos de ports para o PlayStation Vita.
 

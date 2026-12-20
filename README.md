@@ -18,11 +18,22 @@ O instalador do jogo (VPK) é gerado com um utilitário para Windows ou Linux qu
 
 [**Baixar o utilitário**](https://github.com/IvandersonBordin/handkerchief-vita/releases/latest) · [**Guia em português**](https://github.com/IvandersonBordin/handkerchief-vita/blob/main/GUIA-PT.md)
 
+## 🚧 Em desenvolvimento
+
+### [Owlboy — Port para PlayStation Vita](https://github.com/IvandersonBordin/owlboy-vita)
+
+Port nativo e não oficial de *Owlboy* para **PlayStation Vita**. O código C# do jogo é traduzido para C++ e compilado para o console, sem emulador.
+
+**Já abre e pode ser jogado em um PS Vita de verdade**, em versão inicial. Ainda não há download, e o código é privado por enquanto.
+
+[**Ver a página do projeto**](https://github.com/IvandersonBordin/owlboy-vita/blob/main/LEIA-ME-PT.md)
+
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![VitaSDK](https://img.shields.io/badge/VitaSDK-003791?style=flat&logo=playstation&logoColor=white)
 ![SDL2](https://img.shields.io/badge/SDL2-1E88E5?style=flat)

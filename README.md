@@ -1,4 +1,4 @@
-# Olá, eu sou o Ivanderson! 👋
+# Olá, eu sou o Ivanderson!
 
 Sou professor, pedagogo e técnico em informática. Gosto de Linux, programação, engenharia reversa e desenvolvimento **homebrew** para consoles.
 
@@ -6,7 +6,7 @@ Estou retomando meus estudos em desenvolvimento de software e pretendo concluir 
 
 ---
 
-## 🎮 Projeto em destaque
+## Projeto em destaque
 
 ### [Handkerchief — Port para PlayStation Vita](https://github.com/IvandersonBordin/handkerchief-vita)
 
@@ -18,7 +18,7 @@ O instalador do jogo (VPK) é gerado com um utilitário para Windows ou Linux qu
 
 [**Baixar o utilitário**](https://github.com/IvandersonBordin/handkerchief-vita/releases/latest) · [**Guia em português**](https://github.com/IvandersonBordin/handkerchief-vita/blob/main/GUIA-PT.md)
 
-## 🚧 Em desenvolvimento
+## Em desenvolvimento
 
 ### [Owlboy — Port para PlayStation Vita](https://github.com/IvandersonBordin/owlboy-vita)
 
@@ -30,19 +30,15 @@ Port nativo e não oficial de *Owlboy* para **PlayStation Vita**. O código C# d
 
 ---
 
-## 🛠️ Tecnologias e ferramentas
+## Tecnologias e ferramentas
 
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![VitaSDK](https://img.shields.io/badge/VitaSDK-003791?style=flat&logo=playstation&logoColor=white)
-![SDL2](https://img.shields.io/badge/SDL2-1E88E5?style=flat)
-![Manjaro](https://img.shields.io/badge/Manjaro-35BF5C?style=flat&logo=manjaro&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude%20Code-D97757?style=flat&logo=claude&logoColor=white)
+![C](https://img.shields.io/badge/C-30363D?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-30363D?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-30363D?style=flat&logo=python&logoColor=white)
+![VitaSDK](https://img.shields.io/badge/VitaSDK-30363D?style=flat&logo=playstation&logoColor=white)
+![SDL2](https://img.shields.io/badge/SDL2-30363D?style=flat)
 
-## 📖 Aprendendo na prática
+## Aprendendo na prática
 
 - Programação em C e fundamentos de sistemas;
 - Engenharia reversa, recompilação estática e ferramentas em Python;
@@ -50,7 +46,7 @@ Port nativo e não oficial de *Owlboy* para **PlayStation Vita**. O código C# d
 
 ---
 
-## 📚 Projetos acadêmicos — ADS / IFRO
+## Projetos acadêmicos — ADS / IFRO
 
 <details>
 <summary>Ver projetos antigos (2019–2021)</summary>

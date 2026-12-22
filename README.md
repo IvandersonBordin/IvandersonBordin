@@ -12,7 +12,7 @@ Estou retomando meus estudos em desenvolvimento de software e pretendo concluir 
 
 Port nativo e não oficial de *Handkerchief*, jogo de PC de 1999, para **PlayStation Vita**. Recompilei o código original de x86 para ARM com C, Python, SDL2 e VitaSDK.
 
-**Campanha completa jogável em beta pública.** Testado em um PS Vita 1000, o port roda da abertura aos créditos, com os 10 territórios e chefes, a 25 FPS originais. Inclui widescreen nativo, controles remapeáveis, salvamento a qualquer momento e suporte opcional à tradução de fã em português do Brasil.
+**Versão 1.0, com a campanha completa jogável.** Testado em um PS Vita 1000, o port roda da abertura aos créditos, com os 10 territórios e chefes, a 25 FPS originais. Inclui widescreen nativo, controles remapeáveis, salvamento a qualquer momento e suporte opcional à tradução de fã em português do Brasil.
 
 O instalador do jogo (VPK) é gerado com um utilitário para Windows ou Linux que usa sua cópia do jogo original.
 

@@ -8,6 +8,18 @@ Estou retomando meus estudos em desenvolvimento de software e pretendo concluir 
 
 ## Projeto em destaque
 
+### [Owlboy — Port para PlayStation Vita](https://github.com/IvandersonBordin/owlboy-vita)
+
+Port nativo e não oficial de *Owlboy* para **PlayStation Vita**. O código C# do jogo é traduzido para C++ e compilado para o console, sem emulador.
+
+**Versão beta disponível para download.** Roda a 60 FPS na maioria das cenas, com som e salvamento funcionando, e foi jogado em várias áreas em um PS Vita de verdade. O jogo ainda não foi testado até o final.
+
+O instalador é gerado no seu computador (Windows ou Linux) a partir da sua cópia do jogo na Steam. Nenhum arquivo do jogo é distribuído.
+
+[**Baixar a versão beta**](https://github.com/IvandersonBordin/owlboy-vita/releases/tag/v0.1.0-beta) · [**Guia em português**](https://github.com/IvandersonBordin/owlboy-vita/blob/main/GUIA-PT.md) · [**Relatar um erro**](https://github.com/IvandersonBordin/owlboy-vita/issues/new/choose)
+
+## Também concluído
+
 ### [Handkerchief — Port para PlayStation Vita](https://github.com/IvandersonBordin/handkerchief-vita)
 
 Port nativo e não oficial de *Handkerchief*, jogo de PC de 1999, para **PlayStation Vita**. Recompilei o código original de x86 para ARM com C, Python, SDL2 e VitaSDK.
@@ -17,16 +29,6 @@ Port nativo e não oficial de *Handkerchief*, jogo de PC de 1999, para **PlaySta
 O instalador do jogo (VPK) é gerado com um utilitário para Windows ou Linux que usa sua cópia do jogo original.
 
 [**Baixar o utilitário**](https://github.com/IvandersonBordin/handkerchief-vita/releases/latest) · [**Guia em português**](https://github.com/IvandersonBordin/handkerchief-vita/blob/main/GUIA-PT.md)
-
-## Em desenvolvimento
-
-### [Owlboy — Port para PlayStation Vita](https://github.com/IvandersonBordin/owlboy-vita)
-
-Port nativo e não oficial de *Owlboy* para **PlayStation Vita**. O código C# do jogo é traduzido para C++ e compilado para o console, sem emulador.
-
-**Já abre e pode ser jogado em um PS Vita de verdade**, em versão inicial. Ainda não há download, e o código é privado por enquanto.
-
-[**Ver a página do projeto**](https://github.com/IvandersonBordin/owlboy-vita/blob/main/LEIA-ME-PT.md)
 
 ---
 
